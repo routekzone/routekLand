@@ -1,0 +1,51 @@
+---
+import MainLayout from "../layouts/main_layout.astro";
+---
+
+<MainLayout>
+  <div class="container mx-auto px-4 py-8">
+    <div class="flex flex-col md:flex-row items-center md:items-start gap-8">
+      <div class="md:w-1/2">
+        
+        <h2 class="text-4xl font-semibold text-teal-600 mt-6 mb-4">Nuestra Historia</h2>
+        <p class="text-gray-600 mb-4">
+          Nuestra historia en Routek Labs comenzó con una visión simple: innovar y resolver problemas complejos. Desde nuestros humildes inicios, nos hemos dedicado a crear soluciones tecnológicas que transforman la forma en que las empresas operan.
+        </p>
+
+        <h2 class="text-3xl font-semibold text-teal-600 mt-6 mb-2">Visión y Misión</h2>
+        <p class="text-gray-600 mb-4">
+          <strong>Misión:</strong> Empoderar a las empresas a través de la tecnología, proporcionando herramientas y servicios que optimizan la productividad y fomentan el crecimiento sostenible.
+        </p>
+        <p class="text-gray-600 mb-4">
+          <strong>Visión:</strong> Ser líderes en innovación B2B, reconocidos por nuestra capacidad para anticipar las necesidades del mercado y entregar soluciones que marcan la diferencia.
+        </p>
+
+        <h2 class="text-3xl font-semibold text-teal-600 mt-6 mb-2">Nuestros Valores</h2>
+        <ul class="list-disc list-inside text-gray-600">
+          <li><strong>Innovación:</strong> Buscamos constantemente nuevas formas de resolver problemas.</li>
+          <li><strong>Integridad:</strong> Actuamos con honestidad y transparencia en todas nuestras interacciones.</li>
+          <li><strong>Excelencia:</strong> Nos esforzamos por la calidad en cada proyecto que emprendemos.</li>
+          <li><strong>Colaboración:</strong> Creemos que el mejor trabajo se logra en equipo.</li>
+        </ul>
+      </div>
+
+      <div class="md:w-1/2 flex flex-col items-center md:items-center gap-6 md:gap-8 md:pl-16 pt-12">
+        <img 
+          src="/image/1Routek.png" 
+          alt="Equipo de Routek Labs 1"
+          class="w-4/5 md:w-3/4 lg:w-2/3 -rotate-3 rounded-lg shadow-xl"
+        />
+        <img 
+          src="/image/2Routek.png" 
+          alt="Equipo de Routek Labs 2"
+          class="w-4/5 md:w-3/4 lg:w-2/3 rotate-3 rounded-lg shadow-xl -ml-16 md:-ml-24"
+        />
+        <img 
+          src="/image/3Routek.png" 
+          alt="Equipo de Routek Labs 3"
+          class="w-4/5 md:w-3/4 lg:w-2/3 -rotate-6 rounded-lg shadow-xl ml-16 md:ml-24"
+        />
+      </div>
+    </div>
+  </div>
+</MainLayout>
