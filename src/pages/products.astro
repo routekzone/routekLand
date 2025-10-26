@@ -1,7 +1,72 @@
 ---
   import MainLayout from '../layouts/main_layout.astro'
+  import TestimoniosCard from '../components/Pages/TestimoniosCard.astro'
+  import CounterRoutek from '../components/Pages/CounterRoutek.astro'
 ---
 
-<MainLayout title="Productos Routek">
-  <p class=" text-2xl text-orange-500"> Estos seran mis productos routek</p>
+<MainLayout title="ROUTEK | Productos">
+    <!-- Seccion GENERAL  -->
+	<section class="py-16 text-center container mx-auto px-4">
+    <h1 class="text-5xl md:text-6xl font-extrabold    mb-4">
+      Impulsamos tu negocio con tecnología
+    </h1>
+    <p class="text-xl text-gray-600 max-w-2xl mx-auto mb-8">
+      Desde hardware de alto rendimiento hasta software a medida y soporte dedicado, Routek es tu socio estratégico.
+    </p>
+    <a href="/services" class="inline-block bg-gradient-to-r from-teal-600 to-teal-900 text-white font-bold py-3 px-8 rounded-full hover:bg-blue-700 transition-colors">
+      Explora nuestros servicios
+    </a>
+  </section>
+  
+  <!-- Seccion de Nuestros SERVICIOS  -->
+  <section class="py-16 bg-gray-100">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8 text-sky-800"> Nuestras Productos </h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="bg-white p-6 rounded-xl shadow-lg text-center">
+          <h3 class="font-bold text-lg mb-2">Routek Store</h3>
+          <p>Tu destino para equipos y accesorios.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+          <h3 class="font-bold text-lg mb-2">Routek Soporte</h3>
+          <p>Mantenimiento y reparación garantizados.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+          <h3 class="font-bold text-lg mb-2">Routek Software</h3>
+          <p>Automatiza y digitaliza tu negocio.</p>
+        </div>
+        <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+          <h3 class="font-bold text-lg mb-2">Routek Labs</h3>
+          <p>Innovación B2B para problemas complejos.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Seccion de TESTIMONIOS  -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-12">Nuestros Partners</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <TestimoniosCard
+          texto="El equipamiento de Routek transformó la productividad de nuestra oficina. El soporte técnico es excepcional, siempre disponible para ayudarnos."
+          autor="Juan Pérez"
+          empresa="Tech Solutions"
+        />
+        <TestimoniosCard
+          texto="Necesitábamos un sistema de control de inventario a medida y Routek no solo lo construyó, sino que superó nuestras expectativas con un diseño intuitivo."
+          autor="María López"
+          empresa="Tienda de Bodegas S.A."
+        />
+        <TestimoniosCard
+          texto="El equipo de Routek Labs nos ayudó a prototipar una solución de nicho que ha revolucionado nuestra forma de trabajar. Son verdaderos innovadores."
+          autor="Carlos Rivera"
+          empresa="Logística Integral"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- Seccion de CONTADOR DE PROYECTOS HECHOS  -->
+  <CounterRoutek />
 </MainLayout> 

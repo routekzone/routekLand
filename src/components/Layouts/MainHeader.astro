@@ -1,27 +1,47 @@
+---
+import { Icon } from "astro-icon/components";
+
+---
 
 <!--  Componente Header -->
 
-<header class="bg-black text-white p-4">
-  <nav class="container mx-auto flex flex-col md:flex-row justify-between items-center">
-    <div class="flex flex-col md:flex-row items-center w-full md:w-auto">
-      <a href="/" class="text-2xl text-emerald-400 font-bold mb-2 md:mb-0">Routek</a>
-      <ul class="flex flex-wrap justify-center space-x-6 md:space-x-8 mt-2 md:mt-0 md:ml-12">
-        <li><a href="/about" class="hover:text-teal-300 transition-colors">Nosotros</a></li>
-        <li><a href="/services" class="hover:text-teal-300 transition-colors">Servicios</a></li>
-        <li><a href="/products" class="hover:text-teal-300 transition-colors">Productos</a></li>
-        <li><a href="/support" class="hover:text-teal-300 transition-colors">Soporte</a></li>
+<header class=" w-full">
+  <nav class=" mx-auto bg-black text-white px-6 py-4 flex flex-col md:flex-row item-center justify-between z-50 relative">
+      
+      <div class=" inline-flex items-center gap-3 text-2xl ">
+        <Icon name="routek" />
+        <p class=" text-2xl  mb-2 md:mb-0 tracking-widest"> ROUTEK </p>
+      </div>
+
+      <ul class="flex flex-wrap justify-center space-x-10 md:space-x-10 mt-2 md:mt-0 md:ml-12">
+        <li class=" flex gap-2 items-center hover:text-green-300 transition-colors">
+          <a href="/software" > Desarrollo </a>
+          <Icon name="software" class=" h-4 w-4" />
+        </li>
+
+        <li class=" flex gap-2 items-center hover:text-green-300 transition-colors">
+          <a href="/products" class=""> Ecomerce </a>
+          <Icon name="ecomerce" class="h-4 w-4" />
+        </li>
+
+        <li class=" flex gap-2 items-center hover:text-green-300 transition-colors">
+          <a href="/security"> Seguridad  </a>
+          <Icon name="shield" class=" h-4 w-4"/>
+        </li>
+
+        <li class=" flex gap-2 items-center hover:text-green-300 transition-colors">
+          <a href="/soporte"> Soporte </a>
+          <Icon name="tools" />
+        </li>
+
+        <a 
+          href="https://wa.me/51907818535"  
+          target="_blank" 
+          class="flex items-center gap-2 cursor-pointer bg-gradient-to-r from-purple-500 to-blue-600 px-3 py-2 rounded-lg transition-transform duration-300 hover:scale-105">
+          <p> Asesoria Gratuita </p>
+          <Icon name="watsap" class=" h-6 w-6"/>
+        </a>
+  
       </ul>
-    </div>
-    
-    <div class="mt-4 md:mt-0">
-      <a 
-        href="https://wa.me/+51907818535" 
-        target="_blank"
-        rel="noopener noreferrer"
-        class="bg-gradient-to-r from-purple-700 to-blue-700 text-white font-bold py-2 px-6 rounded-xl transition-colors"
-      >
-        Contactanos
-      </a>
-    </div>
   </nav>
 </header>
